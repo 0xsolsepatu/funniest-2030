@@ -12,8 +12,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "In 2030, the robot barista will know your order, your face, "
-    "and your birthday — and still spell your name wrong on the cup."
+    "In 2030, the robot barista will remember your oat-milk order, "
+    "your face, and your birthday — and still spell your name wrong on the cup."
 )
 
 
